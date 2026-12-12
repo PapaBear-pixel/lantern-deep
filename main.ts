@@ -1,3 +1,6 @@
+// Lantern Deep — entrypoint. Hands the game in: copies game/ and screenshots/ to /output and
+// writes the dossier the judge reads. The game itself lives under game/ (plain static files,
+// no build step, no network); this program only packages it for grading.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
